@@ -1,0 +1,7 @@
+procs:
+  flutter: flutter run -d windows
+  db:
+    cmd: ["./pocketbase/pocketbase.exe", "serve"]
+  json:
+    shell: dart run build_runner build
+    autostart: false
